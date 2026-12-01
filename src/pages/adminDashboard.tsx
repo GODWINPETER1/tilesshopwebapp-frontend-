@@ -192,9 +192,9 @@ const AdminDashboard: React.FC = () => {
               TABS
           ================================================= */}
 
-          <div className="border-b border-gray-200 dark:border-gray-700 overflow-x-auto">
+          <div className="border-b border-gray-200 dark:border-gray-700 overflow-x-auto cursor-pointer">
 
-            <nav className="flex min-w-max">
+            <nav className="flex min-w-max cursor-pointer">
 
 
               {/* Products */}
