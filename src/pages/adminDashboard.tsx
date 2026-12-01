@@ -200,7 +200,7 @@ const AdminDashboard: React.FC = () => {
               {/* Products */}
 
               <button
-                className={`py-4 px-6 text-center font-medium text-sm whitespace-nowrap ${
+                className={`py-4 px-6 text-center font-medium text-sm cursor-pointer whitespace-nowrap ${
                   activeTab === 'products'
                     ? 'border-b-2 border-blue-500 text-blue-600 dark:text-blue-400'
                     : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300'
@@ -216,7 +216,7 @@ const AdminDashboard: React.FC = () => {
               {/* Variants */}
 
               <button
-                className={`py-4 px-6 text-center font-medium text-sm whitespace-nowrap ${
+                className={`py-4 px-6 text-center font-medium cursor-pointer text-sm whitespace-nowrap ${
                   activeTab === 'variants'
                     ? 'border-b-2 border-blue-500 text-blue-600 dark:text-blue-400'
                     : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300'
@@ -232,7 +232,7 @@ const AdminDashboard: React.FC = () => {
               {/* Other Products */}
 
               <button
-                className={`py-4 px-6 text-center font-medium text-sm whitespace-nowrap ${
+                className={`py-4 px-6 text-center font-medium cursor-pointer text-sm whitespace-nowrap ${
                   activeTab === 'other'
                     ? 'border-b-2 border-blue-500 text-blue-600 dark:text-blue-400'
                     : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300'
@@ -248,7 +248,7 @@ const AdminDashboard: React.FC = () => {
               {/* Orders */}
 
               <button
-                className={`py-4 px-6 text-center font-medium text-sm whitespace-nowrap ${
+                className={`py-4 px-6 text-center font-medium cursor-pointer text-sm whitespace-nowrap ${
                   activeTab === 'orders'
                     ? 'border-b-2 border-blue-500 text-blue-600 dark:text-blue-400'
                     : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300'
