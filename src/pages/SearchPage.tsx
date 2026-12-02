@@ -1,5 +1,6 @@
 import { useProductSearch } from "../hooks/useProductSearch";
 import { useSearchStore } from "../store/search.store";
+import { useNavigate } from "react-router-dom";
 
 const SearchPage = () => {
   const {
@@ -8,7 +9,14 @@ const SearchPage = () => {
     error,
   } = useProductSearch();
 
+  const navigate = useNavigate();
+
   const { searchQuery } = useSearchStore();
+
+  const handleProductClick = (productId: number) => {
+    navigate(`/variants/${productId}`)
+  
+  }
 
   if (isLoading) {
     return (
@@ -46,7 +54,8 @@ const SearchPage = () => {
 
             <div
               key={product.id}
-              className="rounded-2xl bg-white p-3 shadow-sm"
+              onClick={() => handleProductClick(product.id)}
+              className="rounded-2xl bg-white p-3 shadow-sm cursor-pointer hover:shadow-lg transition duration-200"
             >
 
               <img
